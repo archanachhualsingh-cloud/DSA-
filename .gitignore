@@ -1,0 +1,14 @@
+# VS Code
+.vscode/
+
+# Temporary files
+input.txt
+output.txt
+
+# Java bytecode
+*.class
+
+# Build folders
+bin/
+out/
+target/
